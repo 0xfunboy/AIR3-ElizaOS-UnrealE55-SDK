@@ -146,7 +146,7 @@ Star ⭐ the repo if this saved you from API bills!
 ---
 
 ## License
-MIT for plugin code. Verify third‑party libraries (Whisper, DeepSeek, Janus) for their own terms.
+The retained [Convai Apache-2.0 license](LICENSE.md) governs its covered SDK code. See [LICENSING.md](LICENSING.md) for eligible 0xfunboy additions and third-party terms.
 
 ---
 
